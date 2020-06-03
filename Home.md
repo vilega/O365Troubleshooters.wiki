@@ -15,7 +15,7 @@ The following action plans are available:
 *     Tools: Decode SafeLinks URL
 *     Tools: Export Quarantine Messages
 
-**PowerShellGet **is required to install modules from PowerShell Gallery.
+**PowerShellGet** is required to install modules from PowerShell Gallery.
 
 This wiki will be updated to provide information how to use the module.
 To submit feedback please use:	O365TsFeedback@microsoft.com
