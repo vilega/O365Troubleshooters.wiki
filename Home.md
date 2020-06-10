@@ -14,8 +14,10 @@ The following action plans are available:
 *     Tools: Export All Available  Mailbox Diagnostic Logs for a given mailbox
 *     Tools: Decode SafeLinks URL
 *     Tools: Export Quarantine Messages
+*     Tools: Transform IMCEAEX (old LegacyExchangeDN) to X500 address
 
 **PowerShellGet** is required to install modules from PowerShell Gallery.
+Module require **PowerShell 5.1**. Newer version of PowerShell are not supported by Microsoft PowerShell modules yet.
 
 This wiki will be updated to provide information how to use the module.
 To submit feedback please use:	O365TsFeedback@microsoft.com
