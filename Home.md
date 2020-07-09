@@ -3,6 +3,11 @@
 Office 365 Troubleshooters module has been designed to help Office 365 Administrators to do troubleshooting on Office 365 services.
 The module will be monthly updated with new features and improve existing ones.
 
+To Run the O365Troubleshooters Action Plans:
+Install-Module O365Troubleshooters
+Import-Module O365Troubleshooters -force
+Start-O365Troubleshooters
+
 The following action plans are available:
 *     Encryption: Office Message Encryption General Troubleshooting
 *     Mail Flow: SMTP Relay Test
