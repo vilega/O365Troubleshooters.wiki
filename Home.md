@@ -4,9 +4,9 @@ Office 365 Troubleshooters module has been designed to help Office 365 Administr
 The module will be monthly updated with new features and improve existing ones.
 
 To Run the O365Troubleshooters Action Plans:
-`Install-Module O365Troubleshooters`
-`Import-Module O365Troubleshooters -force`
-`Start-O365Troubleshooters`
+*    `Install-Module O365Troubleshooters`
+*    `Import-Module O365Troubleshooters -force`
+*    `Start-O365Troubleshooters`
 
 The following action plans are available:
 *     Encryption: Office Message Encryption General Troubleshooting
