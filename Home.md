@@ -11,6 +11,7 @@ To Run the O365Troubleshooters Action Plans:
 The following action plans are available:
 *     Encryption: Office Message Encryption General Troubleshooting
 *     Mail Flow: SMTP Relay Test
+*     Security: Compromised Tenant Investigation
 *     Tools: Exchange Online Audit Search
 *     Tools: Unified Logging Audit Search
 *     Tools: Azure AD Audit Sign In Log Search
@@ -22,7 +23,7 @@ The following action plans are available:
 *     Tools: Transform IMCEAEX (old LegacyExchangeDN) to X500 address
 
 **PowerShellGet** is required to install modules from PowerShell Gallery.
-Module require **PowerShell 5.1**. Newer version of PowerShell are not supported by Microsoft PowerShell modules yet.
+Module requires **PowerShell 5.1**. Newer version of PowerShell are not supported by Microsoft PowerShell modules yet.
 
 This wiki will be updated to provide information how to use the module.
-To submit feedback please use:	O365TsFeedback@microsoft.com
+To submit feedback you can either submit an issue or reach out via email at : O365TsFeedback@microsoft.com .
