@@ -4,6 +4,7 @@ Office 365 Troubleshooters module has been designed to help Office 365 Administr
 The module will be monthly updated with new features and improve existing ones.
 
 [PowershellGet](https://docs.microsoft.com/en-us/powershell/scripting/gallery/installing-psget?view=powershell-5.1) is required.
+Module requires **PowerShell 5.1**. Newer version of PowerShell are not supported by Microsoft PowerShell modules yet.
 
 To Install & Run O365Troubleshooters:
 *    `Install-Module O365Troubleshooters`
@@ -23,9 +24,6 @@ The following action plans are available:
 *     Tools: Decode SafeLinks URL
 *     Tools: Export Quarantine Messages
 *     Tools: Transform IMCEAEX (old LegacyExchangeDN) to X500 address
-
-**PowerShellGet** is required to install modules from PowerShell Gallery.
-Module requires **PowerShell 5.1**. Newer version of PowerShell are not supported by Microsoft PowerShell modules yet.
 
 This wiki will be updated to provide information how to use the module.
 To submit feedback you can either submit an issue or reach out via email at : O365TsFeedback@microsoft.com .
