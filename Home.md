@@ -3,7 +3,9 @@
 Office 365 Troubleshooters module has been designed to help Office 365 Administrators to do troubleshooting on Office 365 services.
 The module will be monthly updated with new features and improve existing ones.
 
-To Run the O365Troubleshooters Action Plans:
+[PowershellGet](https://docs.microsoft.com/en-us/powershell/scripting/gallery/installing-psget?view=powershell-5.1) is required.
+
+To Install & Run O365Troubleshooters:
 *    `Install-Module O365Troubleshooters`
 *    `Import-Module O365Troubleshooters -force`
 *    `Start-O365Troubleshooters`
